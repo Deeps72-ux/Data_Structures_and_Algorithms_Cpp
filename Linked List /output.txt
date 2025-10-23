@@ -1,0 +1,1 @@
+Enter the total nodes in the Linked List:
